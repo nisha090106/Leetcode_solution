@@ -316,6 +316,7 @@
 | [0328-odd-even-linked-list](https://github.com/nisha090106/Leetcode_solution/tree/master/0328-odd-even-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/nisha090106/Leetcode_solution/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/nisha090106/Leetcode_solution/tree/master/0445-add-two-numbers-ii) |
+| [0725-split-linked-list-in-parts](https://github.com/nisha090106/Leetcode_solution/tree/master/0725-split-linked-list-in-parts) |
 | [0876-middle-of-the-linked-list](https://github.com/nisha090106/Leetcode_solution/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/nisha090106/Leetcode_solution/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/nisha090106/Leetcode_solution/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
